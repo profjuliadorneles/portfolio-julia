@@ -1,2 +1,2 @@
-# portoflio-julia
+# portfolio-julia
 Portfolio pessoal de matemática  educação
