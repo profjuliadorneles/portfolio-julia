@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Planos de Aula | Julia Dorneles</title>
+
+<style>
+:root {
+  --navy: #172b43;
+  --gold: #c5a879;
+  --cream: #f7f4ed;
+  --white: #fffefa;
+  --text: #343b43;
+  --muted: #737a80;
+  --line: #e5dfd3;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--cream);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.7;
+}
+
+.container {
+  width: min(1000px, 90%);
+  margin: auto;
+}
+
+header {
+  background: var(--navy);
+  color: white;
+  padding: 25px 0;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+}
+
+.logo {
+  font-size: 20px;
+}
+
+.logo small {
+  display: block;
+  color: var(--gold);
+  font: 10px Arial, sans-serif;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.hero {
+  background: var(--navy);
+  color: white;
+  padding: 65px 0;
+}
+
+.label {
+  color: var(--gold);
+  font: 11px Arial, sans-serif;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 15px;
+}
+
+h1 {
+  font-size: clamp(38px, 6vw, 58px);
+  font-weight: normal;
+  line-height: 1.15;
+}
+
+.hero p {
+  color: #e0e4e8;
+  max-width: 650px;
+  margin-top: 20px;
+}
+
+section {
+  padding: 65px 0;
+}
+
+h2 {
+  color: var(--navy);
+  font-size: 32px;
+  font-weight: normal;
+  margin-bottom: 15px;
+}
+
+.intro {
+  color: var(--muted);
+  max-width: 700px;
+  margin-bottom: 35px;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  padding: 30px;
+  margin-bottom: 22px;
+}
+
+.date {
+  color: #a27f4c;
+  font: 11px Arial, sans-serif;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+h3 {
+  color: var(--navy);
+  font-size: 23px;
+  font-weight: normal;
+  margin-bottom: 12px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.info {
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+  margin-top: 15px;
+  font-size: 13px;
+}
+
+.info strong {
+  color: var(--navy);
+}
+
+.btn {
+  display: inline-block;
+  background: var(--navy);
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+  font: 12px Arial, sans-serif;
+  margin-top: 15px;
+}
+
+.btn:hover {
+  background: #304966;
+}
+
+.back {
+  display: inline-block;
+  margin-top: 25px;
+  color: var(--gold);
+  text-decoration: none;
+}
+
+footer {
+  background: #101f31;
+  color: white;
+  padding: 30px 0;
+  font-size: 13px;
+}
+
+footer p {
+  color: #c5ccd3;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <a href="index.html" class="logo">
+      Julia Dorneles
+      <small>Matemática e Educação</small>
+    </a>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="container">
+    <div class="label">Portfólio docente</div>
+    <h1>Planos de aula</h1>
+    <p>
+      Propostas didáticas para o ensino de Matemática,
+      desenvolvidas a partir de diferentes metodologias,
+      atividades e experiências de aprendizagem.
+    </p>
+    <a href="index.html" class="back">← Voltar ao portfólio</a>
+  </div>
+</div>
+
+<section>
+  <div class="container">
+
+    <h2>Ensino Fundamental</h2>
+    <p class="intro">
+      Planos e sequências didáticas destinados aos anos finais
+      do Ensino Fundamental.
+    </p>
+
+    <article class="card">
+      <div class="date">Matemática · 8º ano</div>
+
+      <h3>Sequência didática: Probabilidade</h3>
+
+      <p>
+        Proposta de ensino organizada em três aulas de 1h20min,
+        abordando probabilidade de eventos, espaço amostral
+        e princípio multiplicativo da contagem.
+      </p>
+
+      <p>
+        A sequência utiliza o jogo Corrida dos Cavalos como
+        ponto de partida para explorar situações de
+        probabilidade e desenvolver a compreensão dos conceitos.
+      </p>
+
+      <div class="info">
+        <p><strong>Conteúdos:</strong> Probabilidade, espaço amostral e princípio multiplicativo.</p>
+        <p><strong>Metodologia:</strong> Jogo, sistematização teórica, exercícios e avaliação.</p>
+        <p><strong>Duração:</strong> 3 aulas de 1h20min.</p>
+      </div>
+
+      <a
+        href="plano-aula-probabilidade.pdf"
+        class="btn"
+        target="_blank"
+        rel="noopener">
+        Visualizar plano completo
+      </a>
+
+    </article>
+
+    <h2 style="margin-top:55px;">Outros planos</h2>
+
+    <p class="intro">
+      Novos materiais serão adicionados a esta página
+      conforme forem desenvolvidos.
+    </p>
+
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p>Julia Dorneles | Matemática e Educação</p>
+    <p>Portfólio profissional.</p>
+  </div>
+</footer>
+
+</body>
+</html>
