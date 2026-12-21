@@ -1,0 +1,217 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Certificados | Julia Dorneles</title>
+
+<style>
+:root {
+  --navy: #172b43;
+  --gold: #c5a879;
+  --cream: #f7f4ed;
+  --white: #fffefa;
+  --text: #343b43;
+  --muted: #737a80;
+  --line: #e5dfd3;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--cream);
+  color: var(--text);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.7;
+}
+
+.container {
+  width: min(1100px, 90%);
+  margin: auto;
+}
+
+header {
+  border-bottom: 1px solid var(--line);
+  padding: 20px 0;
+}
+
+header a {
+  color: var(--navy);
+  text-decoration: none;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.logo small {
+  display: block;
+  color: var(--muted);
+  font: 10px Arial, sans-serif;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+main {
+  padding: 75px 0;
+}
+
+.label {
+  color: #a27f4c;
+  font: 11px Arial, sans-serif;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+h1 {
+  color: var(--navy);
+  font-size: clamp(36px, 5vw, 52px);
+  font-weight: normal;
+  margin-bottom: 18px;
+}
+
+.intro {
+  max-width: 750px;
+  font-size: 17px;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  padding: 25px;
+}
+
+.card h3 {
+  color: var(--navy);
+  font-size: 19px;
+  font-weight: normal;
+  margin-bottom: 8px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 17px;
+  padding: 10px 16px;
+  background: var(--navy);
+  color: white;
+  text-decoration: none;
+  font: bold 12px Arial, sans-serif;
+}
+
+.btn:hover {
+  background: #263e59;
+}
+
+.back {
+  display: inline-block;
+  margin-top: 50px;
+  color: var(--navy);
+  font: 13px Arial, sans-serif;
+  text-decoration: underline;
+}
+
+footer {
+  background: #101f31;
+  color: white;
+  padding: 30px 0;
+  font-size: 13px;
+}
+
+@media(max-width:700px) {
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  main {
+    padding: 50px 0;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="container">
+    <a class="logo" href="index.html">
+      Julia Dorneles
+      <small>Matemática e Educação</small>
+    </a>
+  </div>
+</header>
+
+<main>
+<div class="container">
+
+  <div class="label">Formação e desenvolvimento</div>
+
+  <h1>Certificados</h1>
+
+  <p class="intro">
+    Nesta página, reúno certificados de cursos,
+    eventos acadêmicos, projetos e outras atividades
+    que fazem parte da minha trajetória profissional.
+  </p>
+
+  <div class="cards">
+
+    <article class="card">
+      <h3>Nome do curso</h3>
+      <p>Instituição · Carga horária · Ano</p>
+      <a class="btn" href="certificado1.pdf" target="_blank">
+        Visualizar certificado
+      </a>
+    </article>
+
+    <article class="card">
+      <h3>Nome do evento</h3>
+      <p>Instituição · Ano</p>
+      <a class="btn" href="certificado2.pdf" target="_blank">
+        Visualizar certificado
+      </a>
+    </article>
+
+    <article class="card">
+      <h3>Nome do projeto</h3>
+      <p>Instituição · Período</p>
+      <a class="btn" href="certificado3.pdf" target="_blank">
+        Visualizar certificado
+      </a>
+    </article>
+
+  </div>
+
+  <a class="back" href="index.html">
+    ← Voltar ao portfólio
+  </a>
+
+</div>
+</main>
+
+<footer>
+  <div class="container">
+    Julia Dorneles | Matemática e Educação
+  </div>
+</footer>
+
+</body>
+</html>
