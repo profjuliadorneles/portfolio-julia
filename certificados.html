@@ -1,217 +1,288 @@
 
+
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Certificados | Julia Dorneles</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<style>
-:root {
-  --navy: #172b43;
-  --gold: #c5a879;
-  --cream: #f7f4ed;
-  --white: #fffefa;
-  --text: #343b43;
-  --muted: #737a80;
-  --line: #e5dfd3;
-}
+    <title>Certificados | Julia Dorneles</title>
 
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
+    <style>
+        :root {
+            --navy: #172b43;
+            --gold: #c5a879;
+            --cream: #f7f4ed;
+            --white: #fffefa;
+            --text: #343b43;
+            --muted: #737a80;
+            --line: #e5dfd3;
+        }
 
-body {
-  background: var(--cream);
-  color: var(--text);
-  font-family: Georgia, "Times New Roman", serif;
-  line-height: 1.7;
-}
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-.container {
-  width: min(1100px, 90%);
-  margin: auto;
-}
+        body {
+            background: var(--cream);
+            color: var(--text);
+            font-family: Georgia, "Times New Roman", serif;
+            line-height: 1.7;
+        }
 
-header {
-  border-bottom: 1px solid var(--line);
-  padding: 20px 0;
-}
+        .container {
+            width: min(1100px, 90%);
+            margin: auto;
+        }
 
-header a {
-  color: var(--navy);
-  text-decoration: none;
-}
+        /* CABEÇALHO */
 
-.logo {
-  font-size: 20px;
-  font-weight: bold;
-}
+        header {
+            border-bottom: 1px solid var(--line);
+            padding: 20px 0;
+        }
 
-.logo small {
-  display: block;
-  color: var(--muted);
-  font: 10px Arial, sans-serif;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
+        header a {
+            color: var(--navy);
+            text-decoration: none;
+        }
 
-main {
-  padding: 75px 0;
-}
+        .logo {
+            font-size: 20px;
+            font-weight: bold;
+        }
 
-.label {
-  color: #a27f4c;
-  font: 11px Arial, sans-serif;
-  letter-spacing: 3px;
-  text-transform: uppercase;
-  margin-bottom: 12px;
-}
+        .logo small {
+            display: block;
+            color: var(--muted);
+            font: 10px Arial, sans-serif;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
 
-h1 {
-  color: var(--navy);
-  font-size: clamp(36px, 5vw, 52px);
-  font-weight: normal;
-  margin-bottom: 18px;
-}
+        /* CONTEÚDO PRINCIPAL */
 
-.intro {
-  max-width: 750px;
-  font-size: 17px;
-  margin-bottom: 40px;
-}
+        main {
+            padding: 75px 0;
+        }
 
-.cards {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 20px;
-}
+        .label {
+            color: #a27f4c;
+            font: 11px Arial, sans-serif;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 12px;
+        }
 
-.card {
-  background: var(--white);
-  border: 1px solid var(--line);
-  padding: 25px;
-}
+        h1 {
+            color: var(--navy);
+            font-size: clamp(36px, 5vw, 52px);
+            font-weight: normal;
+            margin-bottom: 18px;
+        }
 
-.card h3 {
-  color: var(--navy);
-  font-size: 19px;
-  font-weight: normal;
-  margin-bottom: 8px;
-}
+        .intro {
+            max-width: 750px;
+            font-size: 17px;
+            margin-bottom: 40px;
+        }
 
-.card p {
-  color: var(--muted);
-  font-size: 14px;
-}
+        /* CARTÕES DOS CERTIFICADOS */
 
-.btn {
-  display: inline-block;
-  margin-top: 17px;
-  padding: 10px 16px;
-  background: var(--navy);
-  color: white;
-  text-decoration: none;
-  font: bold 12px Arial, sans-serif;
-}
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
 
-.btn:hover {
-  background: #263e59;
-}
+        .card {
+            background: var(--white);
+            border: 1px solid var(--line);
+            padding: 25px;
+        }
 
-.back {
-  display: inline-block;
-  margin-top: 50px;
-  color: var(--navy);
-  font: 13px Arial, sans-serif;
-  text-decoration: underline;
-}
+        .card h3 {
+            color: var(--navy);
+            font-size: 19px;
+            font-weight: normal;
+            margin-bottom: 8px;
+        }
 
-footer {
-  background: #101f31;
-  color: white;
-  padding: 30px 0;
-  font-size: 13px;
-}
+        .card p {
+            color: var(--muted);
+            font-size: 14px;
+        }
 
-@media(max-width:700px) {
-  .cards {
-    grid-template-columns: 1fr;
-  }
+        /* BOTÃO DE VISUALIZAÇÃO */
 
-  main {
-    padding: 50px 0;
-  }
-}
-</style>
+        .btn {
+            display: inline-block;
+            margin-top: 17px;
+            padding: 10px 16px;
+            background: var(--navy);
+            color: white;
+            text-decoration: none;
+            font: bold 12px Arial, sans-serif;
+        }
+
+        .btn:hover {
+            background: #263e59;
+        }
+
+        /* VOLTAR AO PORTFÓLIO */
+
+        .back {
+            display: inline-block;
+            margin-top: 50px;
+            color: var(--navy);
+            font: 13px Arial, sans-serif;
+            text-decoration: underline;
+        }
+
+        /* RODAPÉ */
+
+        footer {
+            background: #101f31;
+            color: white;
+            padding: 30px 0;
+            font-size: 13px;
+        }
+
+        /* RESPONSIVIDADE */
+
+        @media (max-width: 700px) {
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            main {
+                padding: 50px 0;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-<header>
-  <div class="container">
-    <a class="logo" href="index.html">
-      Julia Dorneles
-      <small>Matemática e Educação</small>
-    </a>
-  </div>
-</header>
+    <!-- CABEÇALHO -->
 
-<main>
-<div class="container">
+    <header>
+        <div class="container">
+            <a class="logo" href="index.html">
+                Julia Dorneles
+                <small>Matemática e Educação</small>
+            </a>
+        </div>
+    </header>
 
-  <div class="label">Formação e desenvolvimento</div>
+    <!-- CONTEÚDO -->
 
-  <h1>Certificados</h1>
+    <main>
+        <div class="container">
 
-  <p class="intro">
-    Nesta página, reúno certificados de cursos,
-    eventos acadêmicos, projetos e outras atividades
-    que fazem parte da minha trajetória profissional.
-  </p>
+            <div class="label">Formação e desenvolvimento</div>
 
-  <div class="cards">
+            <h1>Certificados</h1>
 
-    <article class="card">
-      <h3>Nome do curso</h3>
-      <p>Instituição · Carga horária · Ano</p>
-      <a class="btn" href="certificado1.pdf" target="_blank">
-        Visualizar certificado
-      </a>
-    </article>
+            <p class="intro">
+                Nesta página, reúno certificados de cursos,
+                eventos acadêmicos, projetos e outras atividades
+                que fazem parte da minha trajetória profissional.
+            </p>
 
-    <article class="card">
-      <h3>Nome do evento</h3>
-      <p>Instituição · Ano</p>
-      <a class="btn" href="certificado2.pdf" target="_blank">
-        Visualizar certificado
-      </a>
-    </article>
+            <div class="cards">
 
-    <article class="card">
-      <h3>Nome do projeto</h3>
-      <p>Instituição · Período</p>
-      <a class="btn" href="certificado3.pdf" target="_blank">
-        Visualizar certificado
-      </a>
-    </article>
+                <article class="card">
+                    <h3>1º Encontro Internacional de Matemática Recreativa</h3>
+                    <p>UFMG · 2026</p>
+                    <a class="btn" href="certificadoenimar.pdf" target="_blank">
+                        Visualizar certificado
+                    </a>
+                </article>
 
-  </div>
+                <article class="card">
+                    <h3>21º Oficina de Jogos Matemáticos</h3>
+                    <p>Projeto Visitas · 2024</p>
+                    <a class="btn" href="oficina2024.pdf" target="_blank">
+                        Visualizar certificado
+                    </a>
+                </article>
 
-  <a class="back" href="index.html">
-    ← Voltar ao portfólio
-  </a>
+                <article class="card">
+                    <h3>Semana do Conhecimento UFMG 2024</h3>
+                    <p>UFMG · 2024</p>
+                    <a class="btn" href="semanadoconhecimento.pdf" target="_blank">
+                        Visualizar certificado
+                    </a>
+                </article>
 
-</div>
-</main>
+                <article class="card">
+                    <h3>Educação Brasileira</h3>
+                    <p>IFRS · 60 horas · 2023</p>
+                    <a class="btn" href="educacaobrasileira.pdf" target="_blank">
+                        Visualizar certificado
+                    </a>
+                </article>
 
-<footer>
-  <div class="container">
-    Julia Dorneles | Matemática e Educação
-  </div>
-</footer>
+                <article class="card">
+                    <h3>Mostra de Jogos Matemáticos</h3>
+                    <p>Projeto Visitas · 2023</p>
+                    <a class="btn" href="oficina2023.pdf" target="_blank">
+                        Visualizar certificado
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>Didática</h3>
+                    <p>IFRS · 60 horas · 2023</p>
+                    <a class="btn" href="didatica.pdf" target="_blank">
+                        Visualizar certificado
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>Psicologia da Aprendizagem</h3>
+                    <p>IFRS · 40 horas · 2023</p>
+                    <a class="btn" href="psicologiadaaprendizagem.pdf" target="_blank">
+                        Visualizar certificado
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>Gestão de Pessoas: Conceitos e Processos</h3>
+                    <p>IFRS · 40 horas · 2023</p>
+                    <a class="btn" href="gestaodepessoas.pdf" target="_blank">
+                        Visualizar certificado
+                    </a>
+                </article>
+
+                <article class="card">
+                    <h3>Educação Profissional e o Novo Ensino Médio</h3>
+                    <p>IFRS · 25 horas · 2023</p>
+                    <a class="btn" href="educacaoprofissionaleonovoensinomedio.pdf" target="_blank">
+                        Visualizar certificado
+                    </a>
+                </article>
+
+            </div>
+
+            <a class="back" href="index.html">
+                ← Voltar ao portfólio
+            </a>
+
+        </div>
+    </main>
+
+    <!-- RODAPÉ -->
+
+    <footer>
+        <div class="container">
+            Julia Dorneles | Matemática e Educação
+        </div>
+    </footer>
 
 </body>
 </html>
